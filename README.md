@@ -9,7 +9,7 @@ Welcome to your DSA practice tracker! This repository will help you keep track o
 | Arrays | [Two Sum](./problems/arrays/two-sum.js) | Easy | ✅ Completed (O(n)) | 2025-12-26 |
 | Arrays | [Contains Duplicate](./problems/arrays/contains-duplicate.js) | Easy | ✅ Completed (O(n)) | 2025-12-26 |
 | Arrays | [Valid Anagram](./problems/arrays/valid-anagram.js) | Easy | ✅ Completed (O(n)) | 2025-12-26 |
-| Arrays | [Group Anagrams](./problems/arrays/group-anagrams.js) | Medium | 🟡 In Progress | 2025-12-26 |
+| Arrays | [Group Anagrams](./problems/arrays/group-anagrams.js) | Medium | 🟡 Optimizing | 2025-12-26 |
 
 ## 📚 Topics Roadmap
 

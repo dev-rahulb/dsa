@@ -49,7 +49,6 @@ function isAnagram(s, t) {
         }
 
     }
-    console.log(myhash);
     return true;
 }
 

@@ -28,6 +28,54 @@
  */
 function groupAnagrams(strs) {
     // Your code here
+    let array = [];
+    let skipindex = [];
+    for (let i = 0; i < strs.length; i++) {
+        if (skipindex.includes(i)) {
+            continue;
+        }
+        let str = strs[i];
+        let innerarray = [];
+
+        innerarray.push(str);
+        for (let j = i + 1; j < strs.length; j++) {
+            let str2 = strs[j];
+            if (isAnagram(str, str2)) {
+                innerarray.push(str2);
+                skipindex.push(j);
+            }
+        }
+        array.push(innerarray);
+    }
+    return array;
+}
+function isAnagram(s, t) {
+    if (s.length !== t.length) {
+        return false;
+    }
+    myhash = new Map();
+    for (let i = 0; i < s.length; i++) {
+        const element = s[i];
+        if (myhash.has(element)) {
+            myhash.set(element, myhash.get(element) + 1);
+
+        }
+        else {
+            myhash.set(element, 1);
+        }
+    }
+    for (let i = 0; i < t.length; i++) {
+        const element = t[i];
+        if (myhash.has(element) && myhash.get(element) > 0) {
+            myhash.set(element, myhash.get(element) - 1);
+
+        }
+        else {
+            return false;
+        }
+
+    }
+    return true;
 }
 
 // --- Test Cases ---
